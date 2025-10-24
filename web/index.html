@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang = "hi-en">
+<head>
+    <base href="$FLUTTER_BASE_HREF">
+    <meta charset="UTF-8">
+    <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+    <title>Flutter Sikho - Best Flutter Course in Hindi</title>
+    <meta name="description" content="Master Flutter, Dart & Firebase with Hindi courses. Build real-world apps, learn backend with Firebase & become job-ready.Enroll now!">
+    <meta name="keywords" content="Flutter course in Hindi, Dart tutorials, Firebase backend course, App development, Learn Flutter, Buy Flutter course, Hindi programming, flutter sikho , flutter online class , flutter firebase tutorial, course">
+    <link rel="canonical" href="https://www.https://fluttersikho.com/"/>
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="flutter_course_website">
+    <link rel="apple-touch-icon" href="icons/Icon-192.png">
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="manifest" href="manifest.json">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17072587520">
+    </script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'AW-17072587520');
+    </script>
+    <!-- Twitter Card data -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@YourTwitterHandle">
+    <meta name="twitter:title" content="Flutter Sikho - Learn Flutter in Hindi">
+    <meta name="twitter:description" content="Flutter Sikho helps you learn Flutter development in Hindi with tutorials, projects, and more.">
+    <meta name="twitter:image" content="https://fluttersikho.com/assets/twitter-card-image.jpg">
+    <meta name="twitter:url" content="https://fluttersikho.com/">
+    <meta name="google-site-verification" content="Q92XmQfONtU80TBG513kC42SdYaQvx-atY1CFvTUv-s" />
+
+
+    <style>
+        body {
+          margin: 0;
+          padding: 0;
+          overflow: hidden; /* Hide scroll until Flutter loads */
+        }
+
+        #loading_indicator {
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100vw;
+          height: 100vh;
+          background: white;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          z-index: 9999;
+        }
+
+        #loading_indicator img {
+          width: 25vw;
+          height: 25vw;
+          max-width: 150px;
+          max-height: 150px;
+          filter: hue-rotate(90deg);
+        }
+    </style>
+</head>
+
+<body>
+<!-- ✅ This is the loader that shows at start -->
+<div id="loading_indicator">
+    <img src="./assests/loading.gif" alt="Loading..." />
+</div>
+
+<!-- ✅ Flutter app loader -->
+<script src="flutter_bootstrap.js" async onload="removeLoader()"></script>
+
+<script>
+    function removeLoader() {
+      // Wait for Flutter engine to mount, then remove loader
+      window.addEventListener("flutter-first-frame", function () {
+        const loader = document.getElementById("loading_indicator");
+        if (loader) loader.remove();
+          console.log("loader removed sucessfully")
+        // Re-enable scrolling
+        document.body.style.overflow = "auto";
+      });
+    }
+</script>
+
+<!-- ✅ Firebase config (unchanged) -->
+<script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.9.0/firebase-app.js";
+    import { getAnalytics } from "https://www.gstatic.com/firebasejs/11.9.0/firebase-analytics.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyDA2ZLC0tZHqWYMl4wkzrMEMviaVVxstJk",
+      authDomain: "learnflutter-cbf76.firebaseapp.com",
+      projectId: "learnflutter-cbf76",
+      storageBucket: "learnflutter-cbf76.firebasestorage.app",
+      messagingSenderId: "663941611291",
+      appId: "1:663941611291:web:1f5fe36952dd705cdcddbe",
+      measurementId: "G-PXBD237W1T"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const analytics = getAnalytics(app);
+</script>
+</body>
+</html>
